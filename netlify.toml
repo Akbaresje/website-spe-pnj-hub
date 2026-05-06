@@ -1,0 +1,15 @@
+# Netlify Configuration for SPE Hub
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Redirects untuk SPA (Single Page Application)
+# Semua route akan diarahkan ke index.html
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
